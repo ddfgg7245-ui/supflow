@@ -1,0 +1,7 @@
+node_modules/
+.netlify/
+.env
+.env.local
+public/index.html
+public/auth-bridge.js
+*.log

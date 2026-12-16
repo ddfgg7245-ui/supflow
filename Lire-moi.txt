@@ -1,0 +1,16 @@
+SupFlow · Espace prépa (PC local & déploiement Netlify)
+
+=== 1. Utilisation locale sur Windows ===
+1. Ouvre Ouvrir.cmd (détecte Node.js 22+ ou Node portable automatiquement).
+2. Le serveur démarre sur http://127.0.0.1:4189/ (ou 4191–4199 si occupé). Garde la fenêtre ouverte.
+3. En local, tu peux créer plusieurs comptes/sessions isolés via le bouton "Connexion" en haut à droite, ou utiliser le mode Invité.
+4. Pour lancer à la main : node serveur.mjs (Ctrl+C pour arrêter).
+
+=== 2. Mise en ligne gratuite sur Netlify (comptes cloud + base Postgres + fichiers) ===
+1. Pousse ce dossier sur un dépôt GitHub (gratuit).
+2. Crée un compte gratuit sur https://app.netlify.com → "Add new project" → "Import an existing project" → choisis ton dépôt GitHub.
+   Netlify lit automatiquement netlify.toml (build : npm run build, dossier publié : public, fonctions : netlify/functions, migrations Postgres : netlify/database/migrations).
+3. Dans le dashboard Netlify du projet :
+   - Active Identity : Project configuration → Identity → Enable Identity (tu peux aussi activer Google / GitHub dans External providers).
+   - (Facultatif, pour la correction IA serveur) Ajoute la variable d'environnement OPENAI_API_KEY (et SUPFLOW_DAILY_AI_LIMIT, ex. 15) dans Project configuration → Environment variables (scope Functions), puis redéploie.
+4. La base Postgres (@netlify/database) et le stockage fichiers (@netlify/blobs) sont provisionnés automatiquement au déploiement.

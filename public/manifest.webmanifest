@@ -1,0 +1,18 @@
+{
+  "name": "SupFlow — Espace prépa",
+  "short_name": "SupFlow",
+  "description": "Réussir sa CPGE, alléger la charge mentale et analyser sa progression.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f9fa",
+  "theme_color": "#007c70",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' rx='26' fill='%23007c70'/%3E%3Cpath fill='white' d='M18 92 50 28h16L34 92zm26 0 28-50 32 50H84L72 70 60 92Z'/%3E%3C/svg%3E",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
